@@ -304,7 +304,6 @@ class SiteNavbar extends HTMLElement {
             <ul class="nav-menu">
               <li><a href="/index.html" id="nav-home">Home</a></li>
               <li><a href="/resources.html" id="nav-resources">Resources</a></li>
-              <li><a href="/calendar.html" id="nav-calendar">Calendar</a></li>
               <li><a href="/support.html" id="nav-support">Support</a></li>
               <li><a href="/blog.html" id="nav-blog">News</a></li>
               <li><a href="/about.html" id="nav-about">About</a></li>
@@ -480,7 +479,7 @@ class SiteNavbar extends HTMLElement {
       if (window.languageData && window.languageData[lang]) {
         const navHome = this.shadowRoot.querySelector('#nav-home');
         const navResources = this.shadowRoot.querySelector('#nav-resources');
-        const navCalendar = this.shadowRoot.querySelector('#nav-calendar');
+       // const navCalendar = this.shadowRoot.querySelector('#nav-calendar');
         const navSupport = this.shadowRoot.querySelector('#nav-support');
         const navBlog = this.shadowRoot.querySelector('#nav-blog');
         const navAbout = this.shadowRoot.querySelector('#nav-about');
@@ -494,9 +493,9 @@ class SiteNavbar extends HTMLElement {
           navResources.textContent = window.languageData[lang].navResources;
         }
         
-        if (navCalendar && window.languageData[lang].navCalendar) {
-          navCalendar.textContent = window.languageData[lang].navCalendar;
-        }
+        //if (navCalendar && window.languageData[lang].navCalendar) {
+       //   navCalendar.textContent = window.languageData[lang].navCalendar;
+       // }
         
         if (navSupport && window.languageData[lang].navSupport) {
           navSupport.textContent = window.languageData[lang].navSupport;
